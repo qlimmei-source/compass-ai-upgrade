@@ -418,7 +418,7 @@ body.static *,body.static *::before,body.static *::after{animation-duration:0s!i
   function card(n, from) {
     const l = LESSONS.find(x => x.n === +n); if (!l) return;
     const dp = DEPT[l.dept], art = l.art && ART[l.art] ? ART[l.art] : '';
-    const dateTag = l.n === 1 || l.day_tbd ? '' : `<span class="tag">${l.n === 2 ? 'дата под вопросом' : 'дата примерная'}</span>`;
+    const dateTag = l.n <= 2 || l.day_tbd ? '' : `<span class="tag">${l.n === 2 ? 'дата под вопросом' : 'дата примерная'}</span>`;
     let body = `<div class="dp">${GLYPH[dp.glyph]}${esc(dp.name)}</div>`;
     if (l.state === 'locked') {
       body += `<h2>Занятие ${l.n}</h2><div class="when"><span>${cap(longDate(l))}</span>${dateTag}</div><p class="lkt">Тема и материалы пока закрыты.</p>`;
