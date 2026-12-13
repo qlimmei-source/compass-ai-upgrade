@@ -194,4 +194,52 @@ window.addEventListener('scroll',onS,{passive:true});onS();
 btn.addEventListener('click',function(e){e.preventDefault();var r=window.matchMedia('(prefers-reduced-motion: reduce)').matches;window.scrollTo({top:0,behavior:r?'auto':'smooth'})});
 })();
 </script>
+<script>(function(){
+  if(window.__ccInit)return; window.__ccInit=1;
+  var CSS='.cc{cursor:copy;transition:box-shadow .15s ease,background-color .15s ease,border-color .15s ease;border-radius:0}'+
+    '.cc:hover,.cc:focus-visible{box-shadow:0 0 0 2px #ACB948;background-color:#1c1f0c!important;outline:none}'+
+    '.cc.cc-ok{box-shadow:0 0 0 2px #ACB948;background-color:#2a3010!important}'+
+    '.cc-auto{font-family:var(--fp,"VT323",Consolas,monospace)!important;font-weight:400!important;font-style:normal!important;color:var(--g,#ACB948)!important;background:#11110f;border:1px solid var(--line,#2a2a26);padding:1px 8px;white-space:nowrap}';
+  var TIP_CSS='#cc-tip{position:fixed;z-index:2147483000;pointer-events:none;display:flex;align-items:center;gap:6px;padding:5px 9px;background:#ACB948;color:#000;'+
+    'font:700 13px/1 system-ui,"Segoe UI",Arial,sans-serif;letter-spacing:.02em;white-space:nowrap;box-shadow:3px 3px 0 #000;opacity:0;transform:translateY(4px);transition:opacity .12s ease,transform .12s ease}'+
+    '#cc-tip.on{opacity:1;transform:none}#cc-tip svg{display:block}';
+  var ICON='<svg width="13" height="13" viewBox="0 0 13 13" aria-hidden="true"><rect x="4" y="4" width="8" height="8" fill="none" stroke="#000" stroke-width="1.6"/><path d="M1 9V1h8" fill="none" stroke="#000" stroke-width="1.6"/></svg>';
+  function style(root,css){var s=document.createElement('style');s.textContent=css;(root.head||root).appendChild(s)}
+  var tip, hideT, okT, cur=null;
+  function place(el){var r=el.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight,x=Math.max(6,Math.min(innerWidth-w-6,r.left+r.width/2-w/2)),y=r.top-h-8;if(y<6)y=r.bottom+8;tip.style.left=x+'px';tip.style.top=y+'px'}
+  function show(el,ok){clearTimeout(hideT);tip.innerHTML=ok?'Скопировано ✓':ICON+'Скопировать';tip.classList.add('on');place(el)}
+  function hide(){if(okT)return;tip.classList.remove('on')}
+  function text(el){return (el.textContent||'').replace(/\s+/g,' ').trim()}
+  function copy(t){
+    function fb(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+    if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).catch(fb);fb();return Promise.resolve()}
+  function done(el){copy(text(el)).then(function(){el.classList.add('cc-ok');show(el,true);clearTimeout(okT);
+    okT=setTimeout(function(){okT=null;el.classList.remove('cc-ok');if(cur===el&&(el.matches(':hover')||el===(el.getRootNode().activeElement)))show(el,false);else hide()},1500)})}
+  function arm(el){
+    if(el.__cc)return; el.__cc=1; el.classList.add('cc'); el.setAttribute('tabindex','0'); el.setAttribute('role','button');
+    el.setAttribute('aria-label','Скопировать: '+text(el));
+    el.addEventListener('mouseenter',function(){cur=el;if(!okT)show(el,false)});
+    el.addEventListener('mouseleave',function(){if(cur===el)cur=null;hide()});
+    el.addEventListener('focus',function(){cur=el;if(!okT)show(el,false)});
+    el.addEventListener('blur',function(){if(cur===el)cur=null;hide()});
+    el.addEventListener('click',function(e){e.preventDefault();done(el)});
+    el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();done(el)}});
+  }
+  var SKIP='pre,button,a,.btn,.tb,.win.cmd,.demo,h1,h2,h3,h4,[contenteditable],.cc-no';   // .win.cmd — большой блок «Текст для Claude» со своей кнопкой; .card.win — карточка, её плашки копируются
+  function scan(root){
+    [].forEach.call(root.querySelectorAll('code'),function(c){if(c.closest(SKIP)||!/[0-9A-Za-zА-Яа-яЁё]/.test(c.textContent))return;arm(c)});
+    [].forEach.call(root.querySelectorAll('b,em,strong'),function(c){if(c.closest(SKIP)||c.children.length)return;
+      var t=text(c);
+      if(/^\/[a-z][a-z0-9-]*$/.test(t)){c.classList.add('cc-auto');arm(c);return}
+      var m=t.match(/^«(используй навык [a-z0-9-]+)»$/);   // «используй навык …» в тексте гайда — та же плашка, копируется без кавычек
+      if(m){c.textContent=m[1];c.classList.add('cc-auto');arm(c)}});
+  }
+  function init(){
+    tip=document.createElement('div');tip.id='cc-tip';tip.setAttribute('aria-hidden','true');document.body.appendChild(tip);
+    style(document,CSS+TIP_CSS); scan(document);
+    [].forEach.call(document.querySelectorAll('*'),function(h){if(h.shadowRoot){style(h.shadowRoot,CSS);scan(h.shadowRoot)}});
+    addEventListener('scroll',function(){if(cur)place(cur)},true); addEventListener('resize',function(){if(cur)place(cur)});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();</script>
 </body></html>
