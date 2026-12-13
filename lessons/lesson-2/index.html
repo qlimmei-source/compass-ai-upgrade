@@ -556,9 +556,37 @@ p+p{margin-top:12px}
 <main><div class="wrap">
 
 <section class="screen" id="start" data-t="Начало">
+  <style>
+.lnav{margin:0 0 48px}
+.screen:has(>.lnav){scroll-margin-top:100vh}  /* адрес #start открывает самый верх: полоса занятий видна сразу (без этого браузер прокручивал на 124 px) */
+.lnav-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:8px}
+.lt{position:relative;display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:72px;padding:12px 16px;border:2px solid var(--line);background:var(--card);color:var(--ivory);text-decoration:none;font-family:var(--fp);transition:border-color .2s var(--ease),background .2s var(--ease),color .2s var(--ease)}
+.lt .lt-k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);line-height:1.2}
+.lt .lt-d{display:flex;align-items:baseline;gap:10px;font-size:22px;letter-spacing:.04em;line-height:1.1;color:var(--ink)}
+.lt .lt-s{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+a.lt:hover,a.lt:focus-visible{border-color:var(--g);outline:none}
+a.lt:hover .lt-k,a.lt:focus-visible .lt-k{color:var(--g)}
+a.lt:active{transform:translateY(1px)}
+.lt.cur{background:var(--g);border-color:var(--g);color:#000}
+.lt.cur .lt-k,.lt.cur .lt-d,.lt.cur .lt-s{color:#000}
+.lt.cur::after{content:"";position:absolute;left:16px;right:16px;bottom:-10px;height:4px;background:var(--g)}
+.lt.soon:not(.cur){border-style:dashed;border-color:var(--dim);background:none}
+.lt.soon:not(.cur) .lt-d{color:var(--mute)}
+span.lt:not(.cur){cursor:default}
+.lnav-lock{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:16px}
+.lnav-lock .lk-t{display:flex;align-items:center;gap:8px;margin-right:10px;font-family:var(--fp);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.lnav-lock .lk-t svg{display:block;color:var(--dim)}
+.lnav-lock .lk{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid var(--line);font-family:var(--fp);font-size:13px;color:var(--dim);cursor:default}
+.lbtns .big{margin-top:24px}
+</style>
+<nav class="lnav" aria-label="Занятия программы"><div class="lnav-row"><a class="lt" data-date="2026-11-11" href="../intro-11-11/" title="Вводное занятие"><span class="lt-k">Вводное</span><span class="lt-d">11.11<span class="lt-s"></span></span></a><a class="lt" data-date="2026-12-09" href="../lesson-1/" title="Занятие 1 · Логика Claude"><span class="lt-k">Занятие 1</span><span class="lt-d">09.12<span class="lt-s"></span></span></a><span class="lt cur" data-date="2026-12-11" aria-current="page" title="Занятие 2 · Оркестрация"><span class="lt-k">Занятие 2</span><span class="lt-d">11.12<span class="lt-s"></span></span></span><span class="lt soon" data-date="2026-12-15" title="Занятие 3 · Расширения Claude — гайд появится к занятию"><span class="lt-k">Занятие 3</span><span class="lt-d">15.12<span class="lt-s"></span></span></span></div><div class="lnav-lock" role="note" aria-label="Следующие занятия откроются по ходу программы"><span class="lk-t"><svg viewBox="0 0 10 12" width="13" height="16" aria-hidden="true"><g fill="currentColor"><rect x="2" y="0" width="6" height="2"/><rect x="1" y="1" width="2" height="5"/><rect x="7" y="1" width="2" height="5"/><rect x="0" y="5" width="10" height="7"/></g><rect x="4" y="7" width="2" height="3" fill="#000"/></svg>Дальше</span><span class="lk" aria-hidden="true">04</span><span class="lk" aria-hidden="true">05</span><span class="lk" aria-hidden="true">06</span><span class="lk" aria-hidden="true">07</span><span class="lk" aria-hidden="true">08</span><span class="lk" aria-hidden="true">09</span><span class="lk" aria-hidden="true">10</span><span class="lk" aria-hidden="true">11</span><span class="lk" aria-hidden="true">12</span><span class="lk" aria-hidden="true">13</span><span class="lk" aria-hidden="true">14</span><span class="lk" aria-hidden="true">15</span><span class="lk" aria-hidden="true">16</span><span class="lk" aria-hidden="true">17</span><span class="lk" aria-hidden="true">18</span><span class="lk" aria-hidden="true">19</span><span class="lk" aria-hidden="true">20</span><span class="lk" aria-hidden="true">21</span><span class="lk" aria-hidden="true">22</span><span class="lk" aria-hidden="true">23</span><span class="lk" aria-hidden="true">24</span><span class="lk" aria-hidden="true">25</span></div></nav>
+<script>(function(){var t=new Date(),p=function(n){return(n<10?'0':'')+n},d=t.getFullYear()+'-'+p(t.getMonth()+1)+'-'+p(t.getDate());
+[].forEach.call(document.querySelectorAll('.lnav .lt[data-date]'),function(x){var a=x.getAttribute('data-date'),s=x.querySelector('.lt-s');
+x.classList.toggle('soon',a>d);if(s)s.textContent=a>d?'впереди':(a===d?'сегодня':'')})})();</script>
   <div class="label"><i>--------</i><span>Гайд занятия · 11 декабря 2026</span><i>--------</i></div>
   <h1>Занятие 2 — <span class="pl">оркестрация</span></h1>
   <p class="lead">В этом гайде всё, что нужно после занятия 2: набор навыков для Claude, выжимка занятия, домашние задания и сроки.</p>
+  <div class="btns lbtns"><a class="big" href="https://youtu.be/jjohJtLB0es" target="_blank" rel="noopener">Смотреть занятие ↗</a><a class="big o" id="dl" href="files/lesson-2-summary.html" target="_blank" rel="noopener">Выжимка занятия ↗</a></div>
   <h2>С чего начать</h2>
   <ol class="go3">
     <li><b>1</b><div><h3>Поставьте навыки для Claude</h3>
@@ -1599,17 +1627,11 @@ section{padding-top:clamp(56px,8vw,104px)}
       <p class="chk">Как это сделать — по шагам со снимком: <button type="button" class="lnk" data-open="howto-hub">показать по шагам ↑</button> (блок под карточкой набора).</p>
   <div class="win cmd"><div class="tb"><span>Текст для Claude · скопируйте целиком</span><button class="copy" type="button" data-copy="own-pre">Скопировать</button></div><pre id="own-pre">/hub Составь план одного занятия по моему силлабусу. Сначала план, ничего не меняй до моего «делай»</pre></div>
       <p class="chk">Сначала план — потом «делай», как на занятии 1. Прочитайте план, поправьте словами и только затем напишите «делай».</p></div></li>
-    <li><b>3</b><div><h3>Посмотрите занятие</h3>
-      <p>Запись занятия — на YouTube. Выжимка — всё занятие коротко на одной странице: там же её можно скопировать в Claude и попросить применить занятие к Вашему предмету.</p>
-      <div class="btns"><a class="big" href="https://youtu.be/jjohJtLB0es" target="_blank" rel="noopener">Смотреть запись ↗</a><a class="big o" id="dl" href="files/lesson-2-summary.html" target="_blank" rel="noopener">Выжимка занятия ↗</a></div>
-</div></li>
-    <li><b>4</b><div><h3>Сделайте домашние задания</h3>
+    <li><b>3</b><div><h3>Сделайте домашние задания</h3>
       <div class="due"><span class="kk">После занятия 1 · до вторника, 15 декабря, 19:00</span><p>Восемь правил в Вашу памятку CLAUDE.md и одно задание из пяти на выбор. Всё — в гайде занятия 1.</p><a href="https://qlimmei-source.github.io/compass-ai-upgrade/lessons/lesson-1/#hw1" target="_blank" rel="noopener">Домашнее задание занятия 1 →</a></div>
       <div class="due"><span class="kk">После занятия 2 · до четверга, 17 декабря, 19:00</span><p>Одно задание из четырёх на выбор — в этом гайде.</p><button type="button" class="lnk" data-go="hw">Домашнее задание занятия 2 →</button></div>
       <p>Сдавайте в группу Telegram, в тему «📤 Сдать домашку»: файлом или снимком экрана с ответом Claude. В работах студентов вместо фамилии пишите номер: «Работа 1», «Работа 2».</p></div></li>
   </ol>
-  <h2>Что было на занятии</h2>
-  <ol class="plan" id="plan"></ol>
   <div class="note"><b>Ваш помощник теперь умеет:</b> передать работу в новый чат и ничего не потерять, делить работу между агентами и проверять её, вести главный чат и отвечать Вам цветными плашками.</div>
 </section>
 
@@ -1933,7 +1955,7 @@ section{padding-top:clamp(56px,8vw,104px)}
   S.forEach(function(s,i){
     var li=document.createElement('li'),b=document.createElement('button');b.type='button';
     b.innerHTML='<span>'+(i<9?'0':'')+(i+1)+'</span>'+esc(s.getAttribute('data-t'));b.onclick=function(){closeToc();show(i)};li.appendChild(b);tl.appendChild(li);
-    if(i>0&&i<S.length-1){var l2=document.createElement('li'),b2=document.createElement('button');b2.type='button';b2.textContent=s.getAttribute('data-t');b2.onclick=function(){show(i)};l2.appendChild(b2);pl.appendChild(l2);}
+    if(i>0&&i<S.length-1){var l2=document.createElement('li'),b2=document.createElement('button');b2.type='button';b2.textContent=s.getAttribute('data-t');b2.onclick=function(){show(i)};l2.appendChild(b2);if(pl)pl.appendChild(l2);}
   });
   var prev=document.getElementById('prev'),nx=document.getElementById('next-b'),cnt=document.getElementById('cnt');
   function show(i,noScroll){
