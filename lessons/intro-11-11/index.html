@@ -222,6 +222,7 @@ p+p{margin-top:12px}
 .deckf{position:relative;aspect-ratio:16/9;margin-top:24px;border:2px solid var(--line);background:#000}
 .deckf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .introw h2{margin-top:48px}
+.introw #hw{scroll-margin-top:96px}
 </style>
 </head>
 <body>
@@ -281,15 +282,31 @@ x.classList.toggle('soon',a>d);if(s)s.textContent=a>d?'впереди':(a===d?'�
   <div class="label"><i>--------</i><span>Гайд занятия · 11 ноября 2026</span><i>--------</i></div>
   <h1>Вводное занятие — <span class="pl">Claude Code</span></h1>
   <p class="lead">Что умеет Claude, как его поставить и с чего начать домашнее задание.</p>
-  <div class="btns lbtns"><a class="big" href="https://youtu.be/SgJ1Zclk9z0" target="_blank" rel="noopener">Смотреть занятие ↗</a><a class="big o" id="dl" href="files/intro-summary.html" target="_blank" rel="noopener">Выжимка занятия ↗</a></div>
+  <div class="btns lbtns"><a class="big" href="https://youtu.be/SgJ1Zclk9z0" target="_blank" rel="noopener">Смотреть занятие ↗</a><a class="big o" id="dl" href="files/intro-summary.html" target="_blank" rel="noopener">Выжимка занятия ↗</a><a class="big o" href="#hw">Домашнее задание ↓</a></div>
   <h2>Установка</h2>
   <p>Claude ставится один раз, на компьютер. Инструкция — по шагам.</p>
   <div class="btns"><a class="big o" href="install.html" target="_blank" rel="noopener">Инструкция по установке ↗</a></div>
+  <h2 id="hw">Домашнее задание</h2>
+  <p>Три задания на своём компьютере, Claude ведёт по каждому сам: 1 — навести порядок в папке; 2 — из разложенного сделать таблицу, отчёт или презентацию; 3 — сделать свою полезную вещь для работы: Claude задаст вопросы по одному и соберёт первую версию.</p>
+  <ol class="steps">
+    <li><b>1</b><div>Откройте Claude → Code → проект test1, как на занятии.</div></li>
+    <li><b>2</b><div>Скопируйте текст кнопкой ниже, вставьте его в поле ввода (prompt box) и нажмите Enter.</div></li>
+    <li><b>3</b><div>Дальше Claude ведёт сам. Появится окно с вопросом — прочитайте, что просит Claude, и нажмите «Разрешить» (Allow).</div></li>
+  </ol>
+  <div class="win"><div class="tb"><span>Текст для Claude · скопируйте целиком</span><button class="copy" type="button" data-copy="hw-pre">Скопировать</button></div><pre id="hw-pre">Домашнее задание: https://qlimmei-source.github.io/compass-ai-upgrade/homework.zip
+Если папки «Домашнее задание» здесь нет — скачай архив и распакуй в неё одной короткой строкой (curl.exe и Expand-Archive, на Mac — curl и ditto -x -k), без других команд. Затем веди меня по «Домашнее задание/CLAUDE.md».</pre></div>
+  <div class="btns"><a class="big o" href="https://qlimmei-source.github.io/compass-ai-upgrade/homework.zip" target="_blank" rel="noopener">Скачать архив (zip) ↗</a></div>
   <h2>Презентация занятия</h2>
   <p>Листать — стрелками на клавиатуре: щёлкните по презентации, затем → и ←.</p>
   <div class="deckf"><iframe src="deck.html" title="Презентация вводного занятия" loading="lazy"></iframe></div>
   <div class="btns"><a class="big o" href="deck.html" target="_blank" rel="noopener">Открыть презентацию на весь экран ↗</a></div>
 </section>
 </div></main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.copy'),function(b){b.onclick=function(){
+  var t=document.getElementById(b.getAttribute('data-copy')).textContent;
+  function ok(){b.textContent='Скопировано ✓';b.classList.add('done');setTimeout(function(){b.textContent='Скопировать';b.classList.remove('done')},2200)}
+  function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.focus();a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a);ok()}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fb)}else fb();
+}})})();</script>
 </body>
 </html>
