@@ -280,8 +280,6 @@ x.classList.toggle('soon',a>d);if(s)s.textContent=a>d?'впереди':(a===d?'�
   <p class="lead">Здесь коротко всё, что было на занятии, и домашнее задание. Тексты для Claude можно скопировать одной кнопкой и сразу вставить в чат.</p>
   <p>Примеры на занятии были из графического дизайна. Принцип одинаковый для всех департаментов: меняются только примеры.</p>
   <div class="btns lbtns"><a class="big" href="https://youtu.be/__S9lnWz7Do" target="_blank" rel="noopener">Смотреть занятие ↗</a><a class="big o" id="dl" href="files/lesson-1-summary.html" target="_blank" rel="noopener">Выжимка занятия ↗</a></div>
-  <h2>Что было на занятии</h2>
-  <ol class="plan" id="plan"></ol>
   <div class="btns"><button class="big" type="button" data-go="hw1">Сразу к домашнему заданию</button></div>
   <div class="note"><b>В конце программы — экзамен.</b> Вы защищаете итоговую работу по своему департаменту. Всё, что Вы сделаете и узнаете на занятиях, войдёт в неё.</div>
 </section>
@@ -556,7 +554,7 @@ x.classList.toggle('soon',a>d);if(s)s.textContent=a>d?'впереди':(a===d?'�
   S.forEach(function(s,i){
     var li=document.createElement('li'),b=document.createElement('button');b.type='button';
     b.innerHTML='<span>'+(i<9?'0':'')+(i+1)+'</span>'+s.getAttribute('data-t');b.onclick=function(){closeToc();show(i)};li.appendChild(b);tl.appendChild(li);
-    if(i>0&&i<S.length-1){var l2=document.createElement('li'),b2=document.createElement('button');b2.type='button';b2.textContent=s.getAttribute('data-t');b2.onclick=function(){show(i)};l2.appendChild(b2);pl.appendChild(l2);}
+    if(i>0&&i<S.length-1){var l2=document.createElement('li'),b2=document.createElement('button');b2.type='button';b2.textContent=s.getAttribute('data-t');b2.onclick=function(){show(i)};l2.appendChild(b2);if(pl)pl.appendChild(l2);}
   });
   var prev=document.getElementById('prev'),nx=document.getElementById('next-b'),cnt=document.getElementById('cnt');
   function show(i,noScroll){
