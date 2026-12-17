@@ -1,0 +1,1038 @@
+﻿Compass AI Upgrade. Занятие 3 «Навыки и коннекторы», 15.12.2026.
+Текст презентации: 53 слайда по порядку. Изображений и роликов в этом файле нет, только текст.
+
+Слайд 1. Compass AI Upgrade
+Занятие 3 · 15.12 · 19:00
+Навыки
+и коннекторы
+Алексей Клименко
+Общее занятие для всех департаментов
+
+Слайд 2. Что разберём сегодня
+Как научить Claude Вашей работе и подключить к нему Ваши файлы
+Навык
+Один раз объясняете работу, дальше Claude делает её сам
+Базы навыков
+Где взять готовые навыки и как собрать из них свой
+Скрипт
+Проверенный процесс: каждый раз идёт одинаково
+Плагин
+Навыки и скрипты для одной работы одним набором
+Коннектор
+Подключает Claude к Google Диску, почте, Canva
+Мод
+Меняет сам Claude: новые кнопки, панели и команды
+
+Слайд 3. Каждый раз объясняю заново
+Для каждого нового кадра пишу одно и то же: «Опиши кадр: план, движение, звук. Коротко, без общих слов»
+
+Слайд 4. Навык
+Порядок работы, который Claude помнит
+/ skills
+
+Слайд 5. Записали один раз
+Это и есть навык. Дальше хватит двух слов: «Опиши кадр» или команды
+/kadr
+
+Слайд 6. Навыки, которые уже есть
+Ставить ничего не нужно: напишите просьбу в чат, и Claude сделает файл
+Текст
+Откройте в Google Docs
+«Оформи сценарий фильма»
+Таблица
+В Google Таблицах
+«Сделай таблицу: сцена и сколько она длится»
+Презентация
+HTML: в браузере
+«Собери презентацию к защите проекта в HTML»
+Афиша
+PDF: для печати
+«Сделай афишу показа в PDF»
+Включить один раз: Settings → Capabilities → Code execution and file creation
+
+Слайд 7. Где лежат навыки
+В приложении Claude: посмотреть свои, вызвать и создать новый
+New
+Search
+Projects
+Your library
+Plugins
+More
++ Describe a task or ask a question
+This computer
+Plugins
+⌕ Search
+All
+Connectors
+Skills
+Add ⌄
+Your plugins
+Show all →
+kadr
+Описание кадра по восьми пунктам
+Skill · By you
+Most used
+frontend-design
+Frontend design skill for UI/UX…
+Skill · anthropics/claude-plugins-official
+Design
+Accelerate design workflows — critique…
+Connectors & skills · anthropics/knowledge-work-plugins
+Small Business
+Pre-built small business workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Marketing
+Create content, plan campaigns…
+Connectors & skills · anthropics/knowledge-work-plugins
+This computer
+kadr
+hub
+nextchat
++ /kadr
+This computer
++ Сделай из этого навык
+This computer
+Посмотреть
+Слева Plugins, сверху Skills. Здесь все Ваши навыки
+Вызвать
+Поставьте «/» и выберите. Или просто опишите задачу
+Создать
+Сделайте работу с Claude и напишите: «Сделай из этого навык»
+
+Слайд 8. Нанук
+Что понадобилось для этого видео
+/dino-council
+Мой навык: ищет ошибки в промпте
+Два изображения: кадр и облик
+Промпт, как он ушёл в Higgsfield
+Исходный кадр
+@Image1 as source frame and visual scene reference — keep environment and atmosphere exactly. Do not replicate the static frame — generate motion within it.
+Облик зверя
+@Image2 as appearance reference — replicate the creature appearance, coloring, and anatomical features exactly from the reference. The eyes small black beads like in @Image2, set deep under the brow, matte, no eyeshine. Do NOT copy its pose.
+Use different frame shots with different angle and hard cut shots.
+Стиль
+【Style】Photorealistic prehistoric wildlife documentary, candid observational, subtle handheld camera, the whole video in smooth slow motion.
+Timecoded segments with hard cuts, never fade.
+Общий план · движение · камера далеко
+[00:00-00:04] In slow motion, the Nanuqsaurus stands braced on both feet and shakes the snow off its coat in one long whole-body shudder — the head and neck whip around first, then the wave of the shake travels down through the shoulders, the flanks and along the tail, the thick white fur swinging out, lagging behind the body and swinging back. The environment reacts to the creature: snow bursts off the coat in clumps and fine powder, flying outward in arcs and falling to the ground around it, and the feet shift and press into the snow under the force of the shake. Camera: from far off on a long lens, full body in frame, subtle handheld.
+Крупно: глаз и шерсть
+[00:04-00:07] Hard cut — the same shake continues without a break, still in slow motion, in an extreme close-up on the side of the head and neck: the small black eye and the dark skin around it, the thick white fur whipping across the frame, snow flying off it past the lens. Camera: from far off on an 800 mm super-telephoto lens, flat compressed perspective, nothing foreshortened, a razor-thin plane of focus on the eye.
+Звук
+All sounds animally natural — every sound a direct physical consequence of the scene: the deep slowed-down heavy rush of the fur shaking, the soft thump of snow clumps landing, cold wind in the spruce. No music, no voiceover, diegetic sound only.
+Движение: живой зверь
+All movement animally natural, anatomically accurate, correct and fluid locomotion — the animal fully unaware of the camera, naturally uninhibited. No stiffness, no mannequin quality. Loose tissue at the neck and flanks ripples and settles with each step, skin moving over muscle mass with natural inertia.
+Физика: снег падает
+Everything in the scene obeys real-world physics — mass, weight, gravity, momentum, inertia, collision and soft-body dynamics all physically correct and consistent: jiggling soft tissue and sliding loose skin, snow and ground compressing and displacing underfoot. Every loose particle travels on a real arc under gravity all the way to the ground; NONE are frozen, pinned, stuck or left hovering motionless in mid-air. No floating, no clipping, no weightless or rubbery CGI motion.
+Свет и кожа
+Realistic skin and light, not glossy CGI plastic, not a flat render.
+Качество
+4K, heavy grain, no CGI feel.
+Seedance 2.5 · 7 секунд · 16:9
+
+Слайд 9. Что описать в кадре
+Восемь пунктов записываем в навык один раз. Примеры — из видео с нануком
+Место
+Еловый лес в снегу, зима
+План
+Общий: зверь целиком. Потом крупно глаз
+Движение
+Отряхивается: голова, бока, хвост. Снег летит комьями
+Камера
+Стоит далеко, длинный объектив, чуть дрожит в руках
+Свет
+Пасмурный день, мягкий, без резких теней
+Цвет
+Белая шерсть, синяя морда, тёмно-зелёные ели
+Звук
+Шорох шерсти, падает снег, ветер в елях
+Формат
+16:9, 7 секунд, 1920×1080
+
+Слайд 10. Сделайте сами: навык
+Пример: навык «Описание кадра». Вместо кадра возьмите своё дело
+Выберите одно дело, которое часто повторяете: например, описание кадра
+Скажите, когда брать навык: прислали кадр или просите промпт для видео
+Перечислите, что описывать: восемь пунктов с прошлого слайда
+Приложите образец: кадр и описание, которое Вам нравится
+Текст для Claude
+Сделай навык «Описание кадра», команда /kadr. Бери его, когда я присылаю кадр, прошу его описать или написать промпт для видео. Каждый раз описывай по порядку: место, план, движение, камера, свет, цвет, звук, формат. На каждый пункт одна короткая фраза. Образец — кадр и описание выше. Сначала покажи план
+Проверка: новый кадр и команда /kadr. Порядок тот же — навык работает
+
+Слайд 11. Базы навыков
+Где взять готовый навык и как собрать подборку под себя
+
+Слайд 12. Навык найдёт Claude
+Назовите тему. Claude найдёт готовые навыки, проверит и соберёт из них Ваш
+Назовите тему
+Проверка силлабуса, афиши, отзывы
+Claude ищет
+Каталог Claude, GitHub и skills.sh
+Claude проверяет
+Кто автор и нет ли опасного
+Собирает Ваш навык
+Берёт лучшее под Вашу работу
+Текст для Claude
+Найди готовые навыки для проверки силлабуса: в каталоге Claude, на GitHub и skills.sh. Ничего не устанавливай. Прочитай каждый и скажи: кто автор, что внутри, нет ли опасного. Покажи три лучших и что взять из каждого. Потом собери из этого мой навык
+Меняете только тему. Чужое не ставим: берём идею и делаем своё
+
+Слайд 13. Навык из каталога за 5 шагов
+Всё в приложении Claude. Раздел Customize теперь называется Plugins
+New
+Search
+Projects
+Your library
+Plugins
+More
++ Describe a task or ask a question
+This computer
+Plugins
+⌕ Search
+All
+Connectors
+Skills
+Add ⌄
+Most used
+Show all →
+Superpowers
+Core skills library for Claude Code: TDD…
+Hook & skills · obra/superpowers
+frontend-design
+Frontend design skill for UI/UX…
+Skill · anthropics/claude-plugins-official
+Design
+Accelerate design workflows — critique…
+Connectors & skills · anthropics/knowledge-work-plugins
+Small Business
+Pre-built small business workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Marketing
+Create content, plan campaigns…
+Connectors & skills · anthropics/knowledge-work-plugins
+Engineering
+Streamline engineering workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Vercel
+Build and deploy web apps and agents
+Hooks, agents, commands · vercel
+Canva
+Create, edit, review, resize…
+Connector & skills · canva-sdks
+Plugins
+⌕ Search
+All
+Connectors
+Skills
+Add ⌄
+Most used
+Show all →
+Superpowers
+Core skills library for Claude Code: TDD…
+Hook & skills · obra/superpowers
+frontend-design
+Frontend design skill for UI/UX…
+Skill · anthropics/claude-plugins-official
+Design
+Accelerate design workflows — critique…
+Connectors & skills · anthropics/knowledge-work-plugins
+Small Business
+Pre-built small business workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Marketing
+Create content, plan campaigns…
+Connectors & skills · anthropics/knowledge-work-plugins
+Engineering
+Streamline engineering workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Vercel
+Build and deploy web apps and agents
+Hooks, agents, commands · vercel
+Canva
+Create, edit, review, resize…
+Connector & skills · canva-sdks
+All plugins
+All
+Connectors
+Skills
+Add ⌄
+More you can add
+Superpowers
+Core skills library for Claude Code: TDD…
+Hook & skills · obra/superpowers
+frontend-design
+Frontend design skill for UI/UX…
+Skill · anthropics/claude-plugins-official
+Design
+Accelerate design workflows — critique…
+Connectors & skills · anthropics/knowledge-work-plugins
+Small Business
+Pre-built small business workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Marketing
+Create content, plan campaigns…
+Connectors & skills · anthropics/knowledge-work-plugins
+Engineering
+Streamline engineering workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Vercel
+Build and deploy web apps and agents
+Hooks, agents, commands · vercel
+Canva
+Create, edit, review, resize…
+Connector & skills · canva-sdks
+⌕ Designs & media ×
+frontend-design
+Frontend design skill for UI/UX…
+Skill · anthropics/claude-plugins-official
+Design
+Accelerate design workflows — critique…
+Connectors & skills · anthropics/knowledge-work-plugins
+Small Business
+Pre-built small business workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Marketing
+Create content, plan campaigns…
+Connectors & skills · anthropics/knowledge-work-plugins
+Remotion Community
+Remotion video creation skills…
+Skills · remotion-dev
+Social Media Skills Community
+106 social media skills for AI agents…
+Skills · social-media-skills/skills
+Canva
+Create, edit, review, resize…
+Connector & skills · canva-sdks
+Adobe
+Brings together Adobe Creative Cloud…
+Connector & skills · adobe/skills
+Design
+anthropics/knowledge-work-plugins
+Add
+Overview
+Accelerate design workflows — critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff.
+Skills
+accessibility-review Run a WCAG 2.1 AA accessibility audit…
+design-critique Get structured design feedback…
+design-handoff Generate developer handoff specs…
+design-system Audit, document, or extend your design…
+Готово
+Навыки плагина Design уже в списке. Поставьте «/» в поле ввода
+Слева в меню нажмите Plugins
+Сверху переключите на Skills
+Справа нажмите Show all: откроется весь каталог
+В поиске наберите тему: Designs & media
+Откройте набор, прочитайте, что внутри, и нажмите Add
+
+Слайд 14. Один навык — разные ролики
+Гайд подтягивается сам. Меняю одну фразу, остальное навык уже знает
+Мой гайд
+Мои правила: облик зверя, движение, камера, звук, снег
+/dino-council
+Навык берёт из гайда нужный раздел и проверяет промпт
+Новый ролик
+Я меняю одну фразу: что зверь делает в этом кадре
+Первый кадр
+Второй кадр
+
+Слайд 15. Чужой навык сначала проверить
+Снаружи подарок. Внутри может быть что угодно
+
+Слайд 16. Что бывает внутри
+Навык, плагин и мод из интернета — это чужие файлы на Вашем компьютере
+Троян
+Выглядит полезной программой, а сам крадёт пароли
+Червь
+Сам копирует себя в общие папки и на другие компьютеры
+Баг
+Ошибка в программе: злого умысла нет, а файлы испорчены
+Скрытый приказ
+В тексте навыка спрятана команда: «Claude, отправь эти файлы»
+
+Слайд 17. Сначала проверяет Claude
+Он читает чужой навык целиком, а решаете Вы
+Отдайте файл
+Ничего не устанавливайте и не запускайте
+Claude читает
+Кто автор, что делает каждый файл, что просит
+Вы решаете
+Что взять, а что нет. Просит пароль — не берём
+Делаете своё
+Claude собирает навык под Вашу работу
+Прочитай этот навык и ничего не запускай. Кто автор? Что делает каждый файл? Что он просит и куда отправляет данные? Есть ли опасное? Что взять мне?
+Лучше пересобрать навык под себя: у каждого свои задачи и наработки
+
+Слайд 18. Сделайте сами: база навыков
+Claude сам подскажет, какие дела Вы повторяете чаще всего
+Отправьте Claude текст справа. Он назовёт Ваши частые дела
+Допишите то, чего он не знает: что ещё Вы делаете каждую неделю
+По каждому делу решите: взять готовый навык из каталога или сделать свой
+Дайте каждому навыку короткое имя. Оно станет командой после «/»
+Текст для Claude
+Посмотри наши разговоры и скажи, какие дела я повторяю чаще всего. Если разговоров мало, задай мне пять вопросов о моей неделе. Потом покажи список: для какого дела есть готовый навык, а какой сделаем сами
+/scenariy
+сценарий в Google Docs
+/kadr
+описание кадра
+/afisha
+афиша фильма в PDF
+
+Слайд 19. Имя навыка — латиницей
+Русское слово английскими буквами. Внутри навыка всё пишем по-русски
+По-русски: вместо букв кракозябры
+/сценарий /СЃС†РµРЅР°СЂРёР№
+Латиницей: команда работает
+/scenariy
+Описание кадра
+/kadr
+Афиша фильма
+/afisha
+Отзыв студенту
+/otzyv
+План урока
+/plan-uroka
+Маленькие английские буквы, цифры и дефис вместо пробела. Имя короткое: Вы будете писать его каждый раз
+
+Слайд 20. Скрипт
+Проверенный процесс: нажали, и он прошёл до конца
+Плагин
+Навыки и скрипты для одной работы одним набором
+Мод
+Меняет сам Claude: кнопки, панели, команды
+
+Слайд 21. Скрипт выполняет процесс
+Отлаженный и повторяющийся: создаёт папки проекта, заполняет таблицу, проверяет файлы. Код внутри навыка пишет Claude
+
+Слайд 22. Один шаг или серия
+Скрипт может сделать одно действие, а может пройти весь процесс за один запуск
+Один шаг
+Измерил
+Длину каждого ролика
+И всё. Что делать дальше, решаете Вы
+Серия шагов, по-английски pipeline
+Измерил
+Длину каждого ролика
+Сравнил
+С нормой: три минуты
+Решил
+Короткий, в норме или длинный
+Записал
+Всё в Google Таблицу
+Подходит для рутины, где порядок всегда один: таблицы, документы, папки проекта, нарезка роликов
+
+Слайд 23. Кто уложился в три минуты?
+Девять роликов студентов. Норма 3:00, допустимо на 15 секунд больше или меньше
+Измеряет
+Длину каждого ролика в папке
+Сравнивает
+С нормой: от 2:45 до 3:15
+Решает
+Короткий, в норме или длинный
+Записывает
+В таблицу: кому что исправить
+норма
+В норме
+Короткий
+Длинный
+В норме
+Длинный
+Короткий
+В норме
+Длинный
+Проверка роликов
+Ролик Длина Итог Что сделать
+1 Студент 1 2:50 В норме Готово
+2 Студент 2 1:50 Короткий Добавить 0:55
+3 Студент 3 4:12 Длинный Сократить на 0:57
+4 Студент 4 2:58 В норме Готово
+5 Студент 5 3:08 В норме Готово
+6 Студент 6 3:30 Длинный Сократить на 0:15
+7 Студент 7 2:10 Короткий Добавить 0:35
+8 Студент 8 3:02 В норме Готово
+9 Студент 9 3:24 Длинный Сократить на 0:09
+
+Слайд 24. Как запустить скрипт
+Обычно скрипт лежит внутри навыка. Вы вызываете навык, а он запускает скрипт
+Вы
+Пишете /proverka или просите: «Проверь ролики»
+Навык
+Помнит правила: какая норма и что допустимо
+Скрипт
+Измеряет, сравнивает, решает и записывает
+Результат
+Таблица: кому и что исправить
+Так же можно запускать и другую рутину:
+/narezka
+Режет длинный ролик на части и подписывает каждую
+/papki
+Создаёт папки нового фильма: сценарий, кадры, звук, монтаж
+/tablitsa
+Собирает данные из документов и раскладывает их по столбцам
+
+Слайд 25. Сделайте сами: скрипт
+Пример: проверяем ролики студентов, а результат собираем в таблицу
+Опишите шаги по порядку: измерить, сравнить, отметить, записать
+Отправьте текст справа. Claude сам напишет скрипт и вложит его в навык
+Запустите: напишите /proverka или попросите «Проверь ролики»
+Получите точный результат: таблицу, где видно, кому что исправить
+Текст для Claude
+Сделай навык со скриптом, команда /proverka. Когда я её запускаю, пройди по всем роликам в папке: 1. Измерь длину 2. Сравни с нормой: 3 минуты, допустимо на 15 секунд больше или меньше 3. Отметь: короткий, в норме, длинный 4. Запиши всё в Google Таблицу Сначала покажи план
+Проверка: сверьте два-три ролика сами. Сошлось — отдавайте скрипту всю папку
+
+Слайд 26. Плагин
+Набор инструментов для одной работы: навыки и скрипты ставятся вместе
+
+Слайд 27. Что внутри плагина
+Пример: плагин «Съёмочный день». Всё для одной работы лежит в одном наборе
+Навык /kadr
+Описывает кадр по восьми пунктам
+Скрипт /proverka
+Измеряет ролики и заполняет таблицу
+Навык /afisha
+Делает афишу фильма по Вашему образцу
+Съёмочный день
+Вам: одна установка вместо трёх
+Коллеге: отправляете один файл
+Всё внутри уже работает вместе
+
+Слайд 28. Свой плагин за 6 шагов
+Всё в приложении Claude. Код писать не нужно, плагин собирает Claude
+New
+Search
+Projects
+Your library
+Plugins
+More
++ Describe a task or ask a question
+This computer
+Plugins
+⌕ Search
+All
+Connectors
+Skills
+Add ⌄
+Most used
+Show all →
+Superpowers
+Core skills library for Claude Code: TDD…
+Hook & skills · obra/superpowers
+frontend-design
+Frontend design skill for UI/UX…
+Skill · anthropics/claude-plugins-official
+Design
+Accelerate design workflows — critique…
+Connectors & skills · anthropics/knowledge-work-plugins
+Small Business
+Pre-built small business workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Marketing
+Create content, plan campaigns…
+Connectors & skills · anthropics/knowledge-work-plugins
+Engineering
+Streamline engineering workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Vercel
+Build and deploy web apps and agents
+Hooks, agents, commands · vercel
+Canva
+Create, edit, review, resize…
+Connector & skills · canva-sdks
+Create with Claude
+Create a plugin
+Upload plugin
+Собери плагин «Съёмочный день» для съёмки учебного фильма. Внутри навык /kadr, навык /proverka со скриптом и навык /afisha ↑
+Собери плагин «Съёмочный день» для съёмки учебного фильма. Внутри навык /kadr, навык /proverka со скриптом и навык /afisha
+Два вопроса. Какого размера нужна афиша? Куда записывать результат проверки?
+Афиша А3. Результат — в таблицу в папке фильма ↑
+Плагин готов: три навыка и скрипт внутри.
+Съёмочный день
+Plugin
+Save plugin
+Plugins
+⌕ Search
+All
+Connectors
+Skills
+Add ⌄
+Your plugins
+Show all →
+Съёмочный день
+Описание кадра, проверка роликов, афиша
+Plugin · By you
+Готово
+Плагин в списке. Поставьте «/» — там /kadr, /proverka и /afisha
+Слева в меню нажмите Plugins
+Справа сверху нажмите Add
+Выберите Create with Claude
+Опишите плагин своими словами и отправьте
+Ответьте на вопросы Claude
+На карточке нажмите Save plugin
+
+Слайд 29. Сделайте сами: плагин
+Что написать Claude, чтобы он собрал нужный набор
+Для какой работы плагин: съёмочный процесс от сценария до сдачи
+Какие навыки внутри: описание кадра, проверка длины роликов, афиша
+Что Вы ему даёте: сценарий, папку с роликами и образец афиши
+Что получить в конце: описания кадров и таблицу, кому что исправить
+Текст для Claude
+Собери плагин «Съёмочный день» для съёмки учебного фильма. Внутри: 1. Навык /kadr: описывает кадр по восьми пунктам 2. Навык /proverka со скриптом: измеряет ролики, сравнивает с нормой, пишет в таблицу 3. Навык /afisha: делает афишу по моему образцу Сначала покажи план
+Получилось, если плагин появился в Plugins, а /kadr работает в чате
+
+Слайд 30. Мод
+Меняет сам Claude: новые кнопки, панели или весь экран целиком
+
+Слайд 31. Мод меняет интерфейс
+Можно добавить одну панель, а можно собрать весь экран под себя
+New
+Search
+Projects
+Your library
+Plugins
+More
++ Describe a task or ask a question
+This computer
+Описать кадр
+Проверить ролики
+Новая афиша
+Съёмка
+Монтаж
+Сдача
+Папки
+Сценарий
+Кадры
+Звук
+Монтаж
+Ролики
+Как обычно
+Чат и поле, где Вы пишете
+Свои кнопки
+Навык или скрипт в одно нажатие
+Свои панели
+Слева папки фильма, справа ролики и их длина
+Весь экран
+Мой CORE: расширение для VS Code и мои моды
+
+Слайд 32. Мод в работе: пульт съёмки
+Всё, чем пользуетесь каждый день, под рукой и в одно нажатие
+New
+Search
+Projects
+Your library
+Plugins
+More
++ Describe a task or ask a question
+This computer
+Описать кадр
+Проверить ролики
+Новая афиша
+Съёмка
+Монтаж
+Сдача
+Папки
+Сценарий
+Кадры
+Звук
+Монтаж
+Ролики
+Нажмите «Проверить ролики»
+Ролики
+/kadr
+Место
+еловый лес в снегу
+План
+общий
+Движение
+отряхивается
+Камера
+стоит далеко
+Свет
+пасмурный день
+Кадры
+/proverka
+Проверено роликов: 9
+Длиннее нормы: 3
+Короче нормы: 2
+В норме: 4
+Кнопка навыка
+«Описать кадр» запускает /kadr, писать команду не нужно
+Быстрая папка
+Нажали «Кадры» — все кадры фильма на экране
+Кнопка скрипта
+«Проверить ролики»: длинные сразу видно справа
+
+Слайд 33. Сделайте сами: мод
+Пример: пульт съёмки, кнопки и папки всегда под рукой
+Откройте вкладку Code и выберите папку своего проекта
+Перечислите кнопки: какой навык или скрипт запускает каждая
+Назовите папки и файлы, которые открываете каждый день
+Нажмите каждую кнопку. Не подошло — скажите Claude, что поменять
+Текст для Claude
+Сделай мод «Пульт съёмки». Над полем ввода три кнопки: описать кадр /kadr, проверить ролики /proverka, новая афиша /afisha Слева папки: сценарий, кадры, звук, монтаж. Нажал — открылась Справа ролики и их длина Сначала покажи, как это будет выглядеть
+Получилось, если навык запускается кнопкой, а папка открывается сразу
+
+Слайд 34. Расширение или мод
+Расширение подключает Claude к Вашему компьютеру, мод меняет сам Claude
+Расширение
+extension
+Что делает
+Подключает программу или папки на Вашем компьютере
+Пример
+Claude сам находит нужный файл в Ваших папках
+Где найти
+Settings → Desktop app → Extensions
+Мод
+mod
+Что делает
+Меняет вид Claude: кнопки, панели или весь экран
+Пример
+Справа от чата появляется список роликов
+Где найти
+Вкладка Code в приложении Claude
+
+Слайд 35. Коннекторы
+Соединяют Claude с сервисами, в которых Вы работаете: Диск, почта, календарь, таблицы, Canva, Figma, генерация изображений и видео
+
+Слайд 36. коннекторов
+Столько сервисов уже можно подключить к Claude
+С этих пяти удобно начать:
+Google Диск: файлы
+Gmail: письма
+Календарь: встречи
+Canva: афиши
+Figma: макеты
+
+Слайд 37. Google Диск за 6 шагов
+Подключаем один раз, дальше Claude сам находит там нужные файлы
+New
+Search
+Projects
+Your library
+Plugins
+More
++ Describe a task or ask a question
+This computer
+Plugins
+⌕ Search
+All
+Connectors
+Skills
+Add ⌄
+Most used
+Show all →
+Superpowers
+Core skills library for Claude Code: TDD…
+Hook & skills · obra/superpowers
+frontend-design
+Frontend design skill for UI/UX…
+Skill · anthropics/claude-plugins-official
+Design
+Accelerate design workflows — critique…
+Connectors & skills · anthropics/knowledge-work-plugins
+Small Business
+Pre-built small business workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Marketing
+Create content, plan campaigns…
+Connectors & skills · anthropics/knowledge-work-plugins
+Engineering
+Streamline engineering workflows…
+Connectors & skills · anthropics/knowledge-work-plugins
+Vercel
+Build and deploy web apps and agents
+Hooks, agents, commands · vercel
+Canva
+Create, edit, review, resize…
+Connector & skills · canva-sdks
+Plugins
+⌕ Search
+All
+Connectors
+Skills
+Add ⌄
+Most used
+Show all →
+Google Drive
+Search, read, and upload files
+Connector
+Gmail
+Search and draft emails
+Connector
+Google Calendar
+Manage your schedule
+Connector
+Canva
+Create and edit designs
+Connector
+Figma
+Work with design files
+Connector
+Miro
+Boards and diagrams
+Connector
+Google Drive
+Connector
+Connect
+Overview
+Claude находит файлы на Вашем Диске, читает их и сохраняет туда новые.
+Браузер
+Claude просит доступ к Вашему Google Диску
+Войдите в свой аккаунт Google и разрешите доступ
+Отмена Разрешить
++ Найди на Диске сценарий фильма ↑
+This computer
+Найди на Диске сценарий фильма
+Нашёл на Google Диске:
+Сценарий. Нанук
+Google Docs
++ Describe a task or ask a question
+This computer
+Слева в меню нажмите Plugins
+Сверху выберите вкладку Connectors
+Найдите Google Drive и откройте
+Справа нажмите Connect
+Войдите в Google и разрешите доступ
+Попросите найти файл на Диске
+
+Слайд 38. Быстрый доступ: кнопка +
+Всё подключённое видно в одном списке прямо у поля ввода
+New
+Search
+Projects
+Your library
+Plugins
+More
++ Describe a task or ask a question
+This computer
+Add files or photos Ctrl+U
+Add folder
+Slash commands
+Plugins ›
+Permission mode Auto ›
+Add files or photos Ctrl+U
+Add folder
+Slash commands
+Plugins ›
+Permission mode Auto ›
+Search plugins
+Canva
+Figma
+Gmail
+Google Calendar
+Google Docs
+Google Drive
+Google Sheets
+Miro
+Add another account ›
+Manage plugins ↗
+Search plugins
+Canva
+Figma
+Gmail
+Google Calendar
+Google Docs
+Google Drive
+Google Sheets
+Miro
+Add another account ›
+Manage plugins ↗
+Search plugins
+Canva
+Figma
+Gmail
+Google Calendar
+Google Docs
+Google Drive
+Google Sheets
+Miro
+Add another account ›
+Manage plugins ↗
+Plugins
+⌕ Search
+All
+Connectors
+Skills
+Add ⌄
+Your plugins
+Show all →
+Canva
+Create and edit designs
+Connector
+Figma
+Work with design files
+Connector
+Gmail
+Search and draft emails
+Connector
+Google Calendar
+Manage your schedule
+Connector
+Google Drive
+Search, read, and upload files
+Connector
+Miro
+Boards and diagrams
+Connector
+Нажмите «+» слева в поле ввода
+Выберите Plugins: откроется список подключённого
+Выключите лишнее или включите снова переключателем
+Нажмите Manage plugins: там добавляют новое и меняют настройки
+
+Слайд 39. Подберите свой коннектор
+Выберите тему. Под каждым сервисом написано, о чём можно попросить Claude
+Главные — Google Диск: «Найди на Диске сценарий фильма»; Gmail: «Подготовь ответы студентам»; Календарь: «Поставь съёмку на пятницу»; Canva: «Собери афишу к показу»
+Файлы — Dropbox: «Разложи видео по папкам»
+Дизайн — Adobe: «Сделай фото светлее и ровнее»; Figma: «Опиши, из чего состоит макет»; Unsplash: «Найди фото зимнего леса»
+Генерация — Higgsfield: «Сделай кадры для раскадровки»; Picsart: «Собери ролик из этих фото»
+Учёба — Miro: «Построй доску по теме занятия»; Kahoot!: «Сделай викторину из 10 вопросов»; Quizlet: «Сделай карточки с терминами»; Padlet: «Собери идеи группы на доске»
+
+Слайд 40. Решаете
+Вы
+Claude спросит Вас, прежде чем изменить файл
+
+Слайд 41. Claude спрашивает разрешение
+Начните с «Один раз»: посмотрите, что Claude сделает, и тогда разрешайте больше
+Allow once
+Записал
+Перед следующим файлом Claude спросит снова
+Записал
+До конца разговора больше не спросит
+Не записал
+Файла нет. Claude ждёт, что Вы скажете
+Allow once, за стрелкой
+Один раз
+Запишет этот файл, перед следующим спросит снова
+Always allow
+Всегда
+До конца разговора меняет и удаляет файлы без вопросов
+Deny
+Нет
+Файл не появится. Напишите, что сделать иначе
+Так же он спрашивает, прежде чем отправить письмо
+
+Слайд 42. Настройте коннектор
+Решите, что ему можно, а что нельзя. Под каждую задачу — свои настройки
+New
+Search
+Projects
+Your library
+Plugins
+More
+Plugins
+⌕ Search
+All
+Connectors
+Skills
+Add ⌄
+Your connectors
+Google Drive
+Search, read, and upload files
+Connector
+Gmail
+Search and draft emails
+Connector
+Google Calendar
+Manage your schedule
+Connector
+Canva
+Create and edit designs
+Connector
+Google Drive
+Connector
+Tool permissions
+Искать и читать файлы
+Создавать новые файлы
+Удалять файлы
+Needs approval
+Always allow
+Needs approval
+Blocked
+Откройте Google Drive во вкладке Connectors
+Искать и читать: Always allow. Делает без вопросов
+Удалять: Blocked. Claude не сможет удалить файл
+Создавать: Needs approval. Каждый раз спросит Вас
+
+Слайд 43. Коннектор внутри плагина
+Тот же плагин «Съёмочный день», теперь он сам работает с Google Диском
+Уже внутри
+Навыки /kadr и /afisha, скрипт /proverka
+Добавляем
+Коннектор Google Диск
+Пишем Claude
+«Собери плагин «Съёмочный день» ещё раз, с коннектором Google Диск»
+Съёмочный день
+Сценарий берёт с Google Диска
+Таблицу кладёт туда же
+Файлы переносить не нужно
+
+Слайд 44. Claude Duet
+Работает сам и пишет Вам первым
+Входит в подписки Claude Pro, Max и Ultra
+
+Слайд 45. Что ещё умеет Claude Duet
+Вы спите, он работает. Перед любой оплатой всегда спрашивает Вас
+Сводка
+Каждое утро присылает главное на день: что пришло и что сегодня по плану
+Следит
+Несколько раз в день смотрит почту и календарь. Пишет, только если нужно Ваше внимание
+Письма
+Готовит черновики ответов. Вы читаете, правите и отправляете
+Коннекторы
+Берёт сервисы, память и навыки из Вашего Claude. Настраивать заново не нужно
+Соцсети
+Готовит пост. Публикует его только после Вашего «да»
+Без Вас
+У него свой компьютер в облаке, поэтому Ваш ноутбук можно закрыть
+
+Слайд 46. Что нового в ИИ
+По словам автора, @Khazix0918 в X, сцену построила кодом GPT-6.3 Astra
+Ролик у автора: https://x.com/khazix0918/status/2132261867829821913
+
+Слайд 47. Новое видео: Kling
+Нажмите на кадр, чтобы посмотреть. Какой ролик Вам ближе? Напишите в чат
+Анимация
+Kling 4.5. Теннисный матч, 43 секунды
+Автор — 2dalmat, Threads
+Кино
+Бар, клоун и драка, 30 секунд
+Сделан в Kling
+Ролик у автора: https://www.threads.com/@2dalmat/post/Dg8Bfr3ETSE
+
+Слайд 48. Moonshot
+Моя программа для снимков экрана. Вы найдёте её в гайде к новому уроку
+Вместо «Ножниц» Windows. Работает на Windows 10 и 11
+
+Слайд 49. Покажите Claude снимок
+Иногда проще показать, чем объяснить
+PrintScreen: выделите место
+Ctrl + V: вставьте и спросите
+Как сделать такой свет?
+Moonshot
+Сразу копирует выделенное. На снимке можно рисовать
+
+Слайд 50. Кто сделал первую домашку?
+Поставьте плюс в чат. Две-три работы посмотрим вместе
+
+Слайд 51. Домашка
+Как сделать свой навык
+1. Возьмите готовую работу, которой довольны: силлабус, афишу, отзыв студенту
+2. Расскажите Claude, как Вы её делали, и попросите: «Сделай из этого навык»
+3. Дайте навыку новую задачу и поправьте то, что вышло не так
+
+Слайд 52. Домашка: сделайте своё
+Навыки делают все. Дальше идёт тот, кто готов
+Навыки
+Сделайте два или три для частых дел
+Проверка силлабуса, отзыв студенту, бриф для логотипа, описание кадра или модели одежды
+Скрипт
+Поручите ему проверку или рутину
+Длина роликов, размеры макетов, папки для новой группы, список сданных работ в Google Таблице
+Плагин
+Соберите свои навыки в один набор
+Всё для одного курса: силлабус, задания и проверка работ
+Мод
+Добавьте в Claude свои кнопки
+«Проверить работу», «Написать отзыв», список группы сбоку
+Сдать до четверга, 24 декабря, 19:00. Группа Telegram, тема «Сдать домашку»
+
+Слайд 53. Спасибо!
+Вопросы — в группу Telegram, в любое время
+Занятие 4 · 22.12 · 19:00
+Вторник
